@@ -1,0 +1,14 @@
+{
+  "name": "ai-agent-219-demo",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "web": "npm run dev -w apps/web",
+    "api": "npm run start:dev -w apps/api",
+    "build": "npm -ws run build",
+    "lint": "npm -ws run lint",
+    "test": "npm -ws run test"
+  }
+}

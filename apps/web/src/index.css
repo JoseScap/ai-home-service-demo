@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 220 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 10%;
+
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 92%;
+    --secondary-foreground: 220 25% 20%;
+
+    --muted: 220 14% 95%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 220 14% 92%;
+    --accent-foreground: 220 25% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 90%;
+    --input: 220 13% 90%;
+    --ring: 220 90% 56%;
+
+    --radius: 0.625rem;
+
+    /* Channel colors */
+    --whatsapp: 142 70% 40%;
+    --messenger: 221 90% 55%;
+    --instagram: 330 80% 55%;
+
+    /* Semantic tokens */
+    --surface-sidebar: 220 18% 96%;
+    --surface-chat: 220 20% 98%;
+    --surface-panel: 0 0% 100%;
+
+    --bubble-outgoing: 220 90% 56%;
+    --bubble-outgoing-foreground: 0 0% 100%;
+    --bubble-incoming: 220 14% 93%;
+    --bubble-incoming-foreground: 220 25% 10%;
+
+    --badge-nuevo: 220 90% 56%;
+    --badge-interesado: 38 92% 50%;
+    --badge-reclamo: 0 72% 51%;
+    --badge-derivado: 262 83% 58%;
+
+    --success: 142 70% 40%;
+    --warning: 38 92% 50%;
+
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .dark {
+    --background: 222 20% 8%;
+    --foreground: 210 20% 96%;
+
+    --card: 222 18% 12%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 222 18% 12%;
+    --popover-foreground: 210 20% 96%;
+
+    --secondary: 222 14% 16%;
+    --secondary-foreground: 210 20% 96%;
+
+    --muted: 222 14% 16%;
+    --muted-foreground: 215 12% 70%;
+
+    --accent: 222 14% 16%;
+    --accent-foreground: 210 20% 96%;
+
+    --border: 222 12% 20%;
+    --input: 222 12% 20%;
+    --surface-sidebar: 222 18% 10%;
+    --surface-chat: 222 20% 9%;
+    --surface-panel: 222 18% 12%;
+
+    --bubble-incoming: 222 14% 16%;
+    --bubble-incoming-foreground: 210 20% 96%;
+  }
+
+  :root[data-chat-theme='whatsapp'] {
+    --primary: 142 70% 40%;
+    --ring: 142 70% 40%;
+    --bubble-outgoing: 142 70% 40%;
+    --success: 142 70% 40%;
+  }
+
+  :root[data-chat-theme='messenger'] {
+    --primary: 221 90% 55%;
+    --ring: 221 90% 55%;
+    --bubble-outgoing: 221 90% 55%;
+    --success: 221 90% 55%;
+  }
+
+  :root[data-chat-theme='instagram'] {
+    --primary: 330 80% 55%;
+    --ring: 330 80% 55%;
+    --bubble-outgoing: 330 80% 55%;
+    --success: 330 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 20px;
+  }
+}
